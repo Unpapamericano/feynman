@@ -1,3 +1,16 @@
+# Feynman research tools
+
+Explore the upstream research workflows and prompts.
+
+This repository is a fork of [Companion-Inc/feynman](https://github.com/Companion-Inc/feynman). The upstream documentation follows.
+
+## Start here
+
+- [prompts/lit.md](prompts/lit.md)
+- [prompts/compare.md](prompts/compare.md)
+- [CONTRIBUTING.md](CONTRIBUTING.md)
+
+
 <p align="center">
   <a href="https://feynman.is">
     <img src="assets/hero.png" alt="Feynman CLI" width="800" />
